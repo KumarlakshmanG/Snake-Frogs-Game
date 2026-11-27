@@ -1,0 +1,15 @@
+{
+  "appId": "com.hungryviper.game",
+  "appName": "Hungry Viper",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "minSdkVersion": 29,
+    "targetSdkVersion": 35,
+    "allowMixedContent": true,
+    "backgroundColor": "#090d16"
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Brown Viper & Frogs: Lotus Pond",
+  "description": "Hunt green frogs in a serene pond with blooming red lotus flowers, controlling a brown viper with black dots that bounces off screen edges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
